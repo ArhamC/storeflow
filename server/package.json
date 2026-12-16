@@ -1,0 +1,16 @@
+{
+  "name": "server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --env-file-if-exists=../.env src/index.js",
+    "start": "node --env-file-if-exists=../.env src/index.js",
+    "seed:demo": "node --env-file-if-exists=../.env src/seed-demo.js"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.3.0",
+    "express": "^5.1.0",
+    "intuit-oauth": "^4.2.0",
+    "pg": "^8.13.0"
+  }
+}

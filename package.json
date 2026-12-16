@@ -1,0 +1,17 @@
+{
+  "name": "storeflow",
+  "private": true,
+  "description": "Multi-store cash-flow dashboard built on the QuickBooks Online API",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,client -c blue,green \"npm run dev -w server\" \"npm run dev -w client\"",
+    "seed:demo": "npm run seed:demo -w server",
+    "build": "npm run build -w client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
